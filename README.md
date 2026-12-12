@@ -41,10 +41,27 @@ Follow the steps below to download and run the application.
 - Wait while the application checks Python and installs the required packages, if necessary.
 - Once the setup is complete, the application will start automatically.
 
-**Step 4: Access the Application**
+**Step 4: Access and Use the Application**
 
-- After the application starts, a local address will be displayed in the command window.
-- The application should open automatically in your default web browser. If it does not, copy the address displayed in the command window and paste it into the address bar of any web browser to access the application.
+- Wait until the application displays a local address in the command window. The application should open automatically in your default web browser. If it does not, copy the address displayed in the command window and paste it into the address bar of any web browser.
+- Once the application opens, upload the dataset when prompted.
+- A preprocessed sample dataset is provided in the **Testing Dataset** folder for testing the application.
+- After uploading the dataset, select the appropriate **Target Attribute** and **Protected Attribute** from the respective dropdown menus.
+- The target attribute is `Probability`. The recommended protected attributes for the provided datasets are listed below:
+
+| Dataset | Protected Attribute |
+|---|---|
+| Adult | sex or race |
+| COMPAS | sex or race |
+| German | sex |
+| Student | sex |
+| Heart | age |
+| Bank | age |
+| Default | sex |
+| MEPS15 | race |
+| MEPS16 | race |
+
+- After selecting the required attributes, proceed with the application as instructed by the on-screen options.
   
 ## Important Instructions
 
