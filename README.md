@@ -43,7 +43,7 @@ Follow the steps below to download and run the application.
 
 **Step 4: Access and Use the Application**
 
-- Wait until the application displays a local address in the command window. The application should open automatically in your default web browser. If it does not, copy the address displayed in the command window and paste it into the address bar of any web browser.
+- The application should open automatically in your default web browser. If it does not, copy the address displayed in the command window and paste it into the address bar of any web browser.
 - Once the application opens, upload the dataset when prompted.
 - A preprocessed sample dataset is provided in the **Testing Dataset** folder for testing the application.
 - After uploading the dataset, select the appropriate **Target Attribute** and **Protected Attribute** from the respective dropdown menus.
