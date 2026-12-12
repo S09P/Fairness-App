@@ -44,8 +44,8 @@ Follow the steps below to download and run the application.
 **Step 4: Access the Application**
 
 - After the application starts, a local address will be displayed in the command window.
-- The application will open automatically in your default web browser. If it does not open automatically, copy the local address displayed in the command window (e.g., http://localhost:8501) and paste it into the address bar of any web browser to access the application.
-
+- The application should open automatically in your default web browser. If it does not, copy the address displayed in the command window and paste it into the address bar of any web browser to access the application.
+  
 ## Important Instructions
 
 - An active and stable internet connection is required during the initial setup to download Python and install the necessary application packages.
