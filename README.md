@@ -61,7 +61,7 @@ Follow the steps below to download and run the application.
 | MEPS15 | race |
 | MEPS16 | race |
 
-- After selecting the required attributes, proceed with the application as instructed by the on-screen options.
+- Once the required attributes have been selected, you may proceed with the application by following the instructions provided on the screen.
   
 ## Important Instructions
 
